@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>오늘의 말씀</title>
+<meta name="claude:search" content="교회 성도가 함께 쓰는 매일 말씀 앱. 같은 큐티 본문을 읽고 다섯 단계로 적고, 성경 전체를 장별로 읽고, 감사 세 가지를 적는다. 매주 설교 영상을 보고 자유 메모를 남긴다. 어려운 낱말을 누르면 뜻이 나오고 쉬운 풀이가 있다. 해 뜨는 언덕과 예배당 그림이 있는 노란 화면. QT 노트, 성경 통독표, 감사 일기.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10231f);--ink:light-dark(#14342b,#f3f0df);--sub:light-dark(#4b655d,#b3c5bc);--sun:light-dark(#ffd23f,#e8b820);--field:light-dark(#fff3c4,#1d3a33);--line:light-dark(#d9dfd3,#35544b);--hot:light-dark(#c93a1d,#ff8f70);--deep:#14342b;--fs:18px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding:16px 0 96px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
+h1,h2,h3{font-family:Jua,"Noto Sans KR",sans-serif;font-weight:400;line-height:1.2;margin:0}h2{font-size:30px}h3{font-size:21px}p{margin:0}
+button,input,textarea,select{font:inherit;color:inherit}button{min-height:44px;border:0;border-radius:12px;padding:8px 16px;background:var(--field);cursor:pointer}
+.main{background:var(--deep);color:#fff;font-weight:700}:root[data-theme=dark] .main{background:var(--sun);color:var(--deep)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .main{background:var(--sun);color:var(--deep)}}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+input,textarea,select{width:100%;background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:10px 12px;font-size:17px}textarea{resize:vertical;min-height:88px;display:block}
+.wrap{max-width:760px;margin:auto;padding-inline:18px}.sub{color:var(--sub)}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{position:relative;background:#ffd23f;color:#14342b;overflow:hidden}
+header svg{display:block;width:100%;height:clamp(230px,36vh,310px)}
+#ttl{position:absolute;inset:18px 0 auto}#ttl h1{font-size:clamp(34px,8vw,46px)}#ttl p{font-weight:500}#ttl #church{font-size:19px;font-weight:700;line-height:1.3;margin-bottom:2px}
+#sun{transition:transform 1.2s ease}.win{fill:#2d5a4c;transition:fill .6s}.win.on{fill:#ffe98a}
+</style>
+<header>
+<svg viewBox="0 0 720 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6cf"/><stop offset="1" stop-color="#ff9a5a"/></linearGradient><linearGradient id="h1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8fbf5a"/><stop offset="1" stop-color="#5f9f52"/></linearGradient></defs>
+<g id="sun"><circle cx="490" cy="215" r="82" fill="#ffe27a"/><circle cx="490" cy="215" r="56" fill="url(#sg)"/></g>
+<path d="M0 218Q120 150 260 205T520 190T720 205V300H0Z" fill="#f2b632"/>
+<path d="M0 250Q170 175 370 235T720 215V300H0Z" fill="url(#h1)"/>
+<g><path d="M414 178h74v62h-74z" fill="#fffaf0"/><path d="M466 178h22v62h-22z" fill="#e7dcc4"/><path d="M406 180l45-32 45 32z" fill="#c93a1d"/><path d="M451 148l45 32h-22z" fill="#a52d15"/><path d="M438 118h26v40h-26z" fill="#fffaf0"/><path d="M433 120l18-24 18 24z" fill="#c93a1d"/><path d="M449 76h4v22h-4zM443 82h16v4h-16z" fill="#14342b"/><path class="win" d="M422 214v-13a6 6 0 0 1 12 0v13z"/><path class="win" d="M445 214v-13a6 6 0 0 1 12 0v13z"/><path class="win" d="M468 214v-13a6 6 0 0 1 12 0v13z"/></g>
+<path d="M0 275Q200 215 400 262T720 250V300H0Z" fill="#2f7a4d"/><path d="M451 240Q430 262 350 272T250 300H345Q370 285 420 272T464 240Z" fill="#ffe9ad"/>
+<g fill="#14533a"><path d="M560 246q-26-6-20-34 8-26 24-30 18 6 24 30 6 28-20 34z"/><path d="M628 250q-20-4-16-26 6-20 18-24 14 4 18 24 4 22-14 26z"/></g><path d="M561 230h5v30h-5zM628 238h4v24h-4z" fill="#5b3a1e"/>
+</svg>
+<div id="ttl"><div class="wrap"><p id="church">은혜교회</p><h1>오늘의 말씀</h1><p id="day"></p></div></div>
+</header>
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff}nav .wrap{display:grid;grid-template-columns:repeat(5,1fr);padding-inline:4px}
+nav button{background:none;border-radius:0;padding:10px 2px;font-weight:700;border-bottom:4px solid transparent}nav [aria-current]{border-color:#ffd23f;color:#ffd23f}
+nav b{display:inline-block;width:.95em;height:.95em;margin-right:.3em;border:2px solid currentColor;border-radius:50%;vertical-align:-.1em}nav b.on{background:#ffd23f;border-color:#ffd23f}
+main{padding-block:26px 110px}.vs{font-size:var(--fs);line-height:1.95;margin:0}.vs p{padding-left:1.9em;text-indent:-1.9em;margin-bottom:4px}.vs sup{display:inline-block;width:1.9em;text-indent:0;font-size:1em;vertical-align:baseline;color:var(--hot);font-weight:700}
+.vs sup small{font-size:.75em}.vs span{text-indent:0;cursor:pointer}.vs .k{text-decoration:underline dotted var(--hot) 2px;text-underline-offset:6px}.vs span:hover,.vs .on{background:var(--sun);color:#14342b;border-radius:4px}
+.vs .easy{padding:14px 16px;text-indent:0;line-height:1.75}.grp{margin-bottom:18px}.grp>button{font-weight:700;margin-top:2px}.easy{background:var(--field);border-radius:14px;padding:14px 16px;margin-top:8px;font-size:calc(var(--fs) - 1px)}
+.bg{border-block:2px solid var(--line);margin:18px 0 20px;padding:4px 0}summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700}summary::after{content:"펼치기";margin-left:auto;color:var(--hot);font-size:15px}[open]>summary::after{content:"접기"}details p{padding-bottom:12px}
+.step{margin-top:26px}.step label{display:block;font:21px/1.3 Jua,sans-serif;margin-bottom:8px}.step p{margin:2px 0 8px;color:var(--sub)}
+.big{width:100%;min-height:56px;font-size:19px;margin-top:26px}.pick{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:8px;margin:10px 0}.pick label{font-size:14px}
+#pop{position:fixed;z-index:20;max-width:min(320px,calc(100vw - 24px));background:var(--deep);color:#fff;border-radius:14px;padding:12px 16px;box-shadow:0 6px 24px #0006;border:1px solid #ffffff40}#pop b{color:#ffd23f;font-size:18px}#pop a{color:#fff;display:inline-block;padding:8px 0 2px}
+</style>
+<nav aria-label="메뉴"><div class="wrap"><button data-t="qt"><b></b>큐티</button><button data-t="bible"><b></b>성경</button><button data-t="thanks"><b></b>감사</button><button data-t="sermon">설교</button><button data-t="records">기록</button></div></nav>
+<main class="wrap">
+<p id="warn" class="easy" hidden>이 브라우저에서는 기록이 저장되지 않아요. 크롬이나 사파리에서 열어 주세요.</p>
+<section id="qt">
+ <h2 id="qref"></h2><div class="row"><p id="qt-t" class="sub" style="flex:1"></p><button data-z="-1" aria-label="글자 작게">가−</button><button data-z="1" aria-label="글자 크게">가+</button></div>
+ <details id="chg"><summary>다른 본문으로 바꾸기</summary><div class="pick"><label>성경<select id="pb"></select></label><label>장<input id="pc" type="number" inputmode="numeric" min="1" value="1"></label><label>시작 절<input id="pf" type="number" inputmode="numeric" min="1" value="1"></label><label>끝 절<input id="pe" type="number" inputmode="numeric" min="1" value="13"></label></div><div class="row"><button id="pgo" class="main">이 본문으로</button><button id="prs">오늘 본문으로</button></div><p id="pm" class="sub" role="status"></p></details>
+ <details class="bg" id="qbg" open><summary>본문을 읽기 전에</summary><p></p></details>
+ <p class="sub" style="margin-bottom:12px">점선 낱말에 커서를 올리거나 손가락으로 누르면 뜻이 나와요. 이해가 안 되는 곳은 <strong>쉬운 풀이</strong>를 눌러 보세요.</p>
+ <div id="qv" class="vs"></div>
+ <h2 style="margin-top:34px">나의 큐티</h2>
+ <div id="steps"></div>
+ <button id="qdone" class="main big"></button>
+ <div id="share" hidden>
+  <h2>함께 나누는 큐티</h2>
+  <div id="gate"><p>교회에서 알려 준 나눔 번호를 넣으면 서로의 큐티를 볼 수 있어요. 한 번만 넣으면 돼요.</p><div class="row"><input id="gcode" aria-label="나눔 번호" placeholder="나눔 번호" inputmode="numeric" style="flex:1" autocomplete="off"><button id="ggo" class="main">들어가기</button></div></div>
+  <div id="room" hidden>
+   <div class="easy"><label for="nick"><strong>이름 또는 별명</strong></label><input id="nick" maxlength="20" autocomplete="off"><p style="margin-top:12px"><strong>나눌 내용</strong></p><div id="sel"></div><button id="put" class="main" style="width:100%;margin-top:10px">내 큐티 나누기</button></div>
+   <div class="row" style="margin-top:20px"><button id="sp" aria-label="전날 나눔">◀</button><h3 id="sd" style="flex:1;text-align:center"></h3><button id="sn" aria-label="다음 날 나눔">▶</button></div>
+   <div id="posts"></div><button id="re">새로 고침</button>
+  </div><p id="sm" role="status"></p>
+ </div>
+</section>
+<section id="bible" hidden>
+ <h2>성경 읽기</h2><p class="sub" id="bprog"></p>
+ <div class="row" style="margin:12px 0"><select id="bb" style="flex:2;width:auto" aria-label="성경 책"></select><select id="bc" style="flex:1;width:auto" aria-label="장"></select><button data-z="-1" aria-label="글자 작게">가−</button><button data-z="1" aria-label="글자 크게">가+</button></div>
+ <div id="bv" class="vs"></div>
+ <button id="bdone" class="main big"></button>
+ <div class="row" style="margin-top:10px"><button id="bp">이전 장</button><span style="flex:1"></span><button id="bn">다음 장</button></div>
+</section>
+<section id="thanks" hidden>
+ <h2>감사 세 가지</h2><p class="sub">작은 일도 좋아요. 쓰는 대로 저장돼요.</p><div id="ths"></div><p id="thok" class="easy" role="status" style="margin-top:20px"></p>
+</section>
+<style>
+.film{display:block;color:inherit;text-decoration:none;border-radius:16px;overflow:hidden;background:var(--field);margin-top:16px}.film svg{display:block;width:100%;height:auto}.film div{padding:16px 18px}.film strong{display:inline-block;margin-top:8px;color:var(--hot)}
+#share{margin-top:44px}#share h2{margin-bottom:10px}#sel label{display:flex;gap:10px;align-items:center;min-height:44px}#sel input{width:22px;height:22px;flex:none}.post{border-bottom:2px solid var(--line);padding:16px 0}.post p{white-space:pre-wrap;margin-top:6px}.post button{margin-top:10px}#posts{margin-bottom:14px}.adm{display:grid;gap:12px;padding-bottom:12px}iframe{display:block;width:100%;aspect-ratio:16/9;border:0}.old{list-style:none;padding:0;margin:8px 0 0}.old a{display:block;color:inherit;text-decoration:none;padding:12px 0;border-bottom:2px solid var(--line)}.old b{display:block}
+</style>
+<section id="sermon" hidden><h2>이번 주 설교</h2><div id="sv"></div>
+ <details class="bg" id="adm" hidden style="margin-top:30px"><summary>관리자: 설교 올리기</summary><div class="adm"><label>관리자 번호<input id="a-code" type="password" autocomplete="off"></label><label>유튜브 링크<input id="a-url" type="url" placeholder="https://youtu.be/..."></label><label>설교 제목<input id="a-title" maxlength="80"></label><label>날짜<input id="a-date" type="date"></label><label>본문 (없어도 돼요)<input id="a-ref" maxlength="60"></label><label>설교자 (없어도 돼요)<input id="a-by" maxlength="30"></label><button id="a-go" class="main">설교 올리기</button></div><p id="a-m" role="status"></p></details></section>
+<style>
+#cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin:12px 0 22px;text-align:center}#cal button{padding:4px 0;min-height:52px;background:none;border-radius:10px;line-height:1.2}#cal .has{background:var(--field)}#cal [aria-pressed=true]{outline:3px solid var(--hot)}
+#cal i{display:block;height:8px;font-size:0}#cal i s{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--hot);margin:0 1px}#dayv dt{font-weight:700;margin-top:14px}#dayv dd{margin:2px 0 0;white-space:pre-wrap}
+</style>
+<section id="records" hidden>
+ <div class="row"><button id="mp" aria-label="지난달">◀</button><h2 id="mt" style="flex:1;text-align:center;font-size:26px"></h2><button id="mn" aria-label="다음 달">▶</button></div>
+ <div id="cal"></div><h3 id="dt"></h3><dl id="dayv"></dl><div class="step"><label for="memo">자유 메모</label><p>설교 노트, 교회 소식, 기도 제목을 마음껏 적어 보세요. 나만 볼 수 있어요.</p><textarea id="memo" style="min-height:150px"></textarea></div>
+ <button id="cp" style="margin-top:12px">이날 기록 복사</button> <span id="cpm" role="status"></span>
+ <details class="bg" style="margin-top:30px"><summary>휴대폰을 바꿀 때 (기록 옮기기)</summary><p>기록은 이 기기에만 저장되고 다른 사람에게 보이지 않아요. 휴대폰을 바꾸거나 인터넷 기록을 지우기 전에 복사해 두세요.</p><div class="row"><button id="bk">전체 기록 복사</button></div><p id="bkm" role="status"></p><textarea id="rs" aria-label="복사해 둔 기록" placeholder="새 기기에서 복사해 둔 기록을 여기에 붙여넣으세요"></textarea><button id="rsb" style="margin:8px 0 12px">기록 불러오기</button></details>
+ <p class="sub" style="font-size:14px">성경 본문: 성경전서 개역한글판(대한성서공회, 1961). 쉬운 풀이와 낱말 뜻은 이해를 돕는 참고 설명이며 AI가 작성했어요. 궁금한 점은 교역자나 선생님께 여쭤보세요.</p>
+</section>
+</main>
+<div id="pop" role="tooltip" hidden></div>
+<script src="data.js"></script>
+<script src="church.js"></script>
+<script>{
+const $=i=>document.getElementById(i),el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
+const NAMES='창세기 출애굽기 레위기 민수기 신명기 여호수아 사사기 룻기 사무엘상 사무엘하 열왕기상 열왕기하 역대상 역대하 에스라 느헤미야 에스더 욥기 시편 잠언 전도서 아가 이사야 예레미야 예레미야애가 에스겔 다니엘 호세아 요엘 아모스 오바댜 요나 미가 나훔 하박국 스바냐 학개 스가랴 말라기 마태복음 마가복음 누가복음 요한복음 사도행전 로마서 고린도전서 고린도후서 갈라디아서 에베소서 빌립보서 골로새서 데살로니가전서 데살로니가후서 디모데전서 디모데후서 디도서 빌레몬서 히브리서 야고보서 베드로전서 베드로후서 요한일서 요한이서 요한삼서 유다서 요한계시록'.split(' ');
+const CH=[50,40,27,36,34,24,21,4,31,24,22,25,29,36,10,13,10,42,150,31,12,8,66,52,5,48,12,14,3,9,1,4,7,3,3,3,2,14,4,28,16,24,21,28,16,16,13,6,6,4,4,5,3,6,4,3,1,13,5,5,3,5,1,1,1,22];
+const START=[2026,11,27]; /* 첫 본문을 시작하는 날 (월은 0부터) */
+const STEPS=[['u','본문 요약'],['g','하나님은 어떤 분이신가요?'],['m','나에게 주시는 말씀'],['a','적용'],['p','기도']];
+const TH=['예) 오늘 아침 맛있는 밥을 먹었어요','예) 친구가 먼저 인사해 줬어요','예) 힘들었지만 하나님이 함께하셨어요'];
+const KEY='todayword-v1';let D={days:{},read:{},size:18,last:[41,1]};
+const ok=x=>x&&typeof x=='object'&&!Array.isArray(x);
+try{const s=JSON.parse(localStorage.getItem(KEY));if(ok(s)&&ok(s.days))D={...D,...s}}catch{}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(D));$('warn').hidden=true}catch{$('warn').hidden=false}};
+const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+let T=iso(new Date());const rec=()=>D.days[T]??={};
+const plan=()=>{const n=new Date(),k=Math.round((Date.UTC(n.getFullYear(),n.getMonth(),n.getDate())-Date.UTC(...START))/864e5);return PLAN[((k%PLAN.length)+PLAN.length)%PLAN.length]};
+const refT=r=>`${NAMES[r[0]-1]} ${r[1]}${r[0]==19?'편':'장'} ${r[2]}${r[3]>r[2]?'~'+r[3]:''}절`;
+/* 성경 파일 8개: 각 파일의 마지막 책 번호 */
+const LASTB=[5,14,19,24,39,42,43,66],cache={};const book=b=>{const g=LASTB.findIndex(x=>b<=x)+1;return(cache[g]??=fetch(`bible-${g}.json`).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(e=>{delete cache[g];throw e})).then(x=>x[b])};
+/* 낱말 */
+const EXA=new Map(),PRE=[];for(const[k,m]of WORDS)for(const w of k)w[0]=='='?EXA.set(w.slice(1),m):PRE.push([w,m]);PRE.sort((a,b)=>b[0].length-a[0].length);
+const mean=w=>EXA.get(w)||PRE.find(p=>w.startsWith(p[0]))?.[1];
+const exp=(b,c)=>PLAN.filter(p=>p.r[0]==b&&p.r[1]==c).flatMap(p=>p.c);
+function draw(box,b,c,ch,f,t){
+ box.replaceChildren();const X=exp(b,c);let v=f;
+ while(v<=t){const x=X.find(x=>v>=x[0]&&v<=x[1]),end=Math.min(t,x?x[1]:Math.min(...X.filter(x=>x[0]>v).map(x=>x[0]-1),t)),g=el('div',null,'grp');
+  for(;v<=end;v++){const p=el('p'),s=el('sup');s.append(el('small',v));p.append(s);
+   if(!ch[v-1])p.append(el('em','(없음)'));
+   else ch[v-1].split(' ').forEach((w,i)=>{if(i)p.append(' ');const h=w.replace(/[^가-힣]/g,''),e=el('span',w);if(h&&mean(h)){e.className='k';e.tabIndex=0;e.setAttribute('role','button')}p.append(e)});g.append(p)}
+  if(x){const u=el('button','쉬운 풀이 보기'),z=el('p',x[2],'easy');z.hidden=true;u.setAttribute('aria-expanded','false');u.onclick=()=>{z.hidden=!z.hidden;u.textContent=z.hidden?'쉬운 풀이 보기':'쉬운 풀이 접기';u.setAttribute('aria-expanded',!z.hidden)};g.append(u,z)}
+  box.append(g)}
+}
+async function load(box,b,c,f,t){const id=box.dataset.q=`${b}-${c}-${f}-${t}`;box.textContent='말씀을 펴고 있어요…';
+ try{const ch=(await book(b))[c-1];if(box.dataset.q==id)draw(box,b,c,ch,f,Math.min(t,ch.length))}
+ catch{if(box.dataset.q!=id)return;const r=el('button','다시 불러오기');r.onclick=()=>load(box,b,c,f,t);box.replaceChildren(el('p','본문을 불러오지 못했어요. 인터넷 연결을 확인해 주세요.'),r)}}
+const pop=$('pop');let pin=null,tm;
+function show(e,p){clearTimeout(tm);document.querySelector('.vs .on')?.classList.remove('on');e.classList.add('on');pin=p?e:null;
+ const w=e.textContent.replace(/[^가-힣]/g,''),m=mean(w);if(!w)return hide();const a=el('a','국어사전에서 더 찾아보기');a.href='https://ko.dict.naver.com/#/search?query='+encodeURIComponent(w);a.target='_blank';a.rel='noopener';
+ pop.replaceChildren(el('b',w),el('div',m||'준비된 뜻이 아직 없어요. 앞뒤 말과 쉬운 풀이를 함께 보세요.'),a);pop.hidden=false;
+ const r=e.getBoundingClientRect(),h=pop.offsetHeight;pop.style.left=Math.max(12,Math.min(r.left,innerWidth-pop.offsetWidth-12))+'px';pop.style.top=(r.bottom+h+12<innerHeight?r.bottom+6:Math.max(6,r.top-h-6))+'px'}
+function hide(){pop.hidden=true;pin=null;document.querySelector('.vs .on')?.classList.remove('on')}
+const W=e=>e.target.closest?.('.vs p>span');
+document.addEventListener('pointerover',e=>{if(e.pointerType!='mouse'||pin)return;const w=e.target.closest?.('.vs .k');if(w)show(w);else if(pop.contains(e.target))clearTimeout(tm);else if(!pop.hidden){clearTimeout(tm);tm=setTimeout(hide,250)}});
+document.addEventListener('click',e=>{const w=W(e);if(w)pin==w?hide():show(w,1);else if(!pop.contains(e.target))hide()});
+document.addEventListener('keydown',e=>{if(e.key=='Escape')hide();if((e.key=='Enter'||e.key==' ')&&W(e)){e.preventDefault();show(W(e),1)}});
+addEventListener('scroll',()=>{if(!pop.hidden)hide()},{passive:true});
+/* 상태 표시 */
+const did=r=>[!!r?.qt,!!r?.read?.length,(r?.th||[]).filter(x=>x?.trim()).length==3];
+function mark(){const d=did(D.days[T]);document.querySelectorAll('nav b').forEach((b,i)=>{b.classList.toggle('on',d[i]);b.parentNode.setAttribute('aria-label',['큐티','성경','감사'][i]+(d[i]?' (마침)':''))});document.querySelectorAll('.win').forEach((w,i)=>w.classList.toggle('on',d[i]));
+ $('sun').style.transform=`translateY(${-28*d.filter(Boolean).length}px)`;
+ $('qdone').textContent=d[0]?'오늘 큐티를 마쳤어요 (취소하려면 누르기)':'오늘 큐티 마치기';
+ const n=(D.days[T]?.th||[]).filter(x=>x?.trim()).length;$('thok').textContent=n==3?'감사 세 가지를 모두 적었어요. 하나님께 "감사합니다" 하고 말해 보세요.':`${3-n}가지 더 적어 볼까요?`}
+/* 큐티 */
+const field=(p,id,t,h,v,ph,on)=>{const d=el('div',null,'step'),l=el('label',t),a=el('textarea');l.htmlFor=a.id=id;a.value=v||'';if(ph)a.placeholder=ph;a.oninput=()=>{on(a.value);save();mark()};d.append(l);if(h)d.append(el('p',h));d.append(a);p.append(d)};
+function qt(){const P=plan(),r=D.days[T]?.ref||P.r,same=PLAN.find(p=>p.r.join()==r.join());
+ $('qref').textContent=refT(r);$('qt-t').textContent=same?same.t:'직접 고른 본문';$('qbg').hidden=!same;$('qbg').querySelector('p').textContent=same?.b||'';
+ [$('pb').value,$('pc').value,$('pf').value,$('pe').value]=r;load($('qv'),r[0],r[1],r[2],r[3]);
+ const s=$('steps');s.replaceChildren();for(const[k,t]of STEPS)field(s,'n-'+k,t,'',D.days[T]?.n?.[k],'',v=>{(rec().n??={})[k]=v;rec().ref??=r})}
+$('qdone').onclick=()=>{const r=rec();r.qt=!r.qt;r.ref??=plan().r;save();mark()};
+NAMES.forEach((n,i)=>{$('pb').add(new Option(n,i+1));$('bb').add(new Option(n,i+1))});
+$('pgo').onclick=async()=>{const[b,c,f,e]=['pb','pc','pf','pe'].map(i=>+$(i).value);try{const ch=(await book(b))[c-1];if(!ch)return $('pm').textContent=`${NAMES[b-1]}는 ${CH[b-1]}장까지 있어요.`;if(!(f>=1&&f<=ch.length&&e>=f&&Number.isInteger(f)&&Number.isInteger(e)))return $('pm').textContent=`절 번호를 확인해 주세요. 이 장은 ${ch.length}절까지 있어요.`;rec().ref=[b,c,f,Math.min(e,ch.length)];save();$('pm').textContent='';$('chg').open=false;qt()}catch{$('pm').textContent='본문을 불러오지 못했어요.'}};
+$('prs').onclick=()=>{rec().ref=plan().r;save();$('pm').textContent='';$('chg').open=false;qt()};
+/* 성경 */
+let B,C;const isR=()=>(D.read[B]||[]).includes(C);
+function bmark(){const n=Object.values(D.read).reduce((a,x)=>a+x.length,0),k=(D.read[B]||[]).length;$('bprog').textContent=`${NAMES[B-1]} ${CH[B-1]}장 중 ${k}장, 성경 전체 1,189장 중 ${n}장 읽었어요.`;$('bdone').textContent=isR()?'읽은 장이에요 (취소하려면 누르기)':`${C}${B==19?'편':'장'} 다 읽었어요`;[...$('bc').options].forEach((o,i)=>o.text=(i+1)+(B==19?'편':'장')+((D.read[B]||[]).includes(i+1)?' (읽음)':''))}
+function go(b,c,top){B=b;C=c;D.last=[b,c];save();$('bb').value=b;$('bc').replaceChildren(...Array.from({length:CH[b-1]},(_,i)=>new Option(i+1,i+1)));$('bc').value=c;bmark();load($('bv'),b,c,1,999);$('bp').disabled=b==1&&c==1;$('bn').disabled=b==66&&c==22;if(top)document.querySelector('nav').nextElementSibling.scrollIntoView()}
+$('bb').onchange=()=>go(+$('bb').value,1);$('bc').onchange=()=>go(B,+$('bc').value);
+$('bp').onclick=()=>C>1?go(B,C-1,1):go(B-1,CH[B-2],1);$('bn').onclick=()=>C<CH[B-1]?go(B,C+1,1):go(B+1,1,1);
+$('bdone').onclick=()=>{const a=D.read[B]??=[],r=rec(),k=B+':'+C;r.read??=[];if(isR()){D.read[B]=a.filter(x=>x!=C);for(const d of Object.values(D.days))if(d.read)d.read=d.read.filter(x=>x!=k)}else{a.push(C);r.read.push(k)}save();bmark();mark()};
+/* 감사 */
+function th(){const s=$('ths');s.replaceChildren();[0,1,2].forEach(i=>field(s,'th-'+i,['첫 번째 감사','두 번째 감사','세 번째 감사'][i],'',D.days[T]?.th?.[i],TH[i],v=>{(rec().th??=['','',''])[i]=v}))}
+/* 기록 */
+let M=new Date(),SEL=T;
+const lines=k=>{const r=D.days[k]||{},o=[];if(r.ref&&(r.qt||Object.values(r.n||{}).some(x=>x)))o.push(['큐티',refT(r.ref)]);for(const[a,t]of STEPS)if(r.n?.[a]?.trim())o.push([t,r.n[a]]);if(r.read?.length)o.push(['읽은 성경',r.read.map(x=>{const[b,c]=x.split(':');return`${NAMES[b-1]} ${c}${b==19?'편':'장'}`}).join(', ')]);const t=(r.th||[]).filter(x=>x?.trim());if(t.length)o.push(['감사',t.map(x=>'- '+x).join('\n')]);if(r.memo?.trim())o.push(['자유 메모',r.memo]);return o};
+const dl=k=>{const[y,m,d]=k.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString('ko-KR',{month:'long',day:'numeric',weekday:'long'})};
+function recs(){const y=M.getFullYear(),m=M.getMonth();$('mt').textContent=`${y}년 ${m+1}월`;const c=$('cal');c.replaceChildren(...'일월화수목금토'.split('').map(x=>el('span',x,'sub')));for(let i=new Date(y,m,1).getDay();i--;)c.append(el('span'));
+ for(let d=1,n=new Date(y,m+1,0).getDate();d<=n;d++){const k=iso(new Date(y,m,d)),q=did(D.days[k]).filter(Boolean).length,b=el('button',d),i=el('i');for(let j=q;j--;)i.append(el('s'));b.append(i);if(lines(k).length)b.className='has';b.setAttribute('aria-pressed',k==SEL);b.setAttribute('aria-label',`${dl(k)}, 세 가지 중 ${q}가지 마침`);b.onclick=()=>{SEL=k;recs()};c.append(b)}
+ $('dt').textContent=dl(SEL);const L=lines(SEL).filter(x=>x[0]!='자유 메모'),v=$('dayv');v.replaceChildren();for(const[a,b]of L)v.append(el('dt',a),el('dd',b));if(!L.length)v.append(el('dd','이날 큐티, 성경, 감사 기록이 없어요.'));$('memo').value=D.days[SEL]?.memo||'';$('cp').hidden=!lines(SEL).length;$('cpm').textContent=''}
+$('memo').oninput=()=>{(D.days[SEL]??={}).memo=$('memo').value;save();$('cp').hidden=!lines(SEL).length;$('cpm').textContent=''};$('memo').onchange=()=>{const k=SEL;[...$('cal').querySelectorAll('button')].forEach(b=>{if(b.getAttribute('aria-pressed')=='true')b.className=lines(k).length?'has':''})};
+$('mp').onclick=()=>{M=new Date(M.getFullYear(),M.getMonth()-1,1);recs()};$('mn').onclick=()=>{M=new Date(M.getFullYear(),M.getMonth()+1,1);recs()};
+const copy=(t,o)=>{const no=()=>o.textContent='복사하지 못했어요. 다시 눌러 주세요.';try{navigator.clipboard.writeText(t).then(()=>o.textContent='복사했어요.',no)}catch{no()}};
+$('cp').onclick=()=>copy(dl(SEL)+'\n\n'+lines(SEL).map(([a,b])=>`[${a}]\n${b}`).join('\n\n'),$('cpm'));$('bk').onclick=()=>copy(JSON.stringify(D),$('bkm'));
+$('rsb').onclick=()=>{const bad=()=>$('bkm').textContent='기록을 읽지 못했어요. 처음부터 끝까지 붙여넣었는지 확인해 주세요.';try{const s=JSON.parse($('rs').value);if(!ok(s)||!ok(s.days)||!ok(s.read))return bad();
+ for(const[k,r]of Object.entries(s.days)){if(!/^\d{4}-\d\d-\d\d$/.test(k)||!ok(r))continue;const c={},R=r.ref;if(Array.isArray(R)&&R.length==4&&R.every(Number.isInteger)&&NAMES[R[0]-1])c.ref=R;if(ok(r.n)){c.n={};for(const[a]of STEPS)if(typeof r.n[a]=='string')c.n[a]=r.n[a]}if(r.qt)c.qt=true;if(typeof r.memo=='string')c.memo=r.memo;if(Array.isArray(r.read))c.read=r.read.filter(x=>/^\d+:\d+$/.test(x)&&NAMES[x.split(':')[0]-1]);if(Array.isArray(r.th))c.th=[0,1,2].map(i=>typeof r.th[i]=='string'?r.th[i]:'');if(!lines(k).length)D.days[k]=c}
+ for(const[b,a]of Object.entries(s.read))if(CH[b-1]&&Array.isArray(a))D.read[b]=[...new Set([...(D.read[b]||[]),...a.filter(x=>Number.isInteger(x)&&x>0&&x<=CH[b-1])])];
+ save();$('rs').value='';all();$('bkm').textContent='기록을 불러왔어요. 이미 적은 날은 그대로 두었어요.'}catch{bad()}};
+/* 교회 서버(구글 시트) */
+const URLX=typeof API=='string'?API:'',LS={get(k){try{return localStorage.getItem('todayword-'+k)||''}catch{return''}},set(k,v){try{localStorage.setItem('todayword-'+k,v)}catch{}}};
+async function call(o){const c=new AbortController(),t=setTimeout(()=>c.abort(),25000);try{const r=await(await fetch(URLX,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(o),signal:c.signal})).json();if(!r.ok)throw{say:r.error||'다시 해 주세요.'};return r}catch(e){throw e.say?e:{say:'연결하지 못했어요. 인터넷을 확인하고 다시 눌러 주세요.'}}finally{clearTimeout(t)}}
+const busy=async(b,f)=>{b.disabled=true;try{await f()}finally{b.disabled=false}};
+let TOK=LS.get('token');if(!TOK){TOK=[...crypto.getRandomValues(new Uint8Array(16))].map(x=>x.toString(16).padStart(2,'0')).join('');LS.set('token',TOK)}
+let SD=T,seq=0;const say=x=>$('sm').textContent=x;
+function room(on){$('gate').hidden=on;$('room').hidden=!on}
+async function posts(){const n=++seq,day=SD;$('sd').textContent=dl(day);$('sn').disabled=day>=T;const v=$('posts');v.replaceChildren(el('p','나눔을 불러오고 있어요…','sub'));say('');
+ try{const r=await call({action:'list',code:LS.get('code'),date:day,token:TOK});if(n!=seq)return;room(true);v.replaceChildren();
+  for(const p of r.posts){const d=el('article',null,'post');d.append(el('h3',p.name),el('span',p.ref,'sub'),el('p',p.body));if(p.mine){const b=el('button','내 글 지우기');let sure=0;b.onclick=()=>{if(!sure){sure=1;b.textContent='정말 지울까요? 한 번 더 누르기';return}busy(b,async()=>{try{await call({action:'del',code:LS.get('code'),date:day,token:TOK});posts()}catch(e){say(e.say)}})};d.append(b)}v.append(d)}
+  if(!r.posts.length)v.append(el('p','아직 나눈 큐티가 없어요.','sub'));return true}
+ catch(e){if(n!=seq)return;v.replaceChildren();say(e.say);if(/나눔 번호/.test(e.say)){LS.set('code','');room(false)}}}
+if(URLX){$('share').hidden=$('adm').hidden=false;$('nick').value=LS.get('nick');$('nick').oninput=()=>LS.set('nick',$('nick').value);
+ for(const[k,t]of STEPS){const l=el('label'),i=el('input');i.type='checkbox';i.id='s-'+k;i.checked=k!='p';l.append(i,t);$('sel').append(l)}
+ $('ggo').onclick=()=>busy($('ggo'),async()=>{const c=$('gcode').value.trim();if(!c)return say('나눔 번호를 넣어 주세요.');LS.set('code',c);await posts()});
+ $('gcode').onkeydown=e=>{if(e.key=='Enter')$('ggo').click()};
+ $('put').onclick=()=>busy($('put'),async()=>{const name=$('nick').value.trim(),r=D.days[T]||{},body=STEPS.filter(([k])=>$('s-'+k).checked&&r.n?.[k]?.trim()).map(([k,t])=>`[${t}]\n${r.n[k].trim()}`).join('\n\n');if(!name)return say('이름이나 별명을 적어 주세요.');if(!body)return say('위의 큐티 칸을 먼저 적어 주세요.');
+  try{await call({action:'post',code:LS.get('code'),date:T,token:TOK,name,ref:refT(r.ref||plan().r),body});SD=T;if(await posts())say('나누었어요. 고친 뒤 다시 누르면 새 글로 바뀌어요.')}catch(e){say(e.say)}});
+ const mv=n=>{const[y,m,d]=SD.split('-').map(Number);SD=iso(new Date(y,m-1,d+n));posts()};$('sp').onclick=()=>mv(-1);$('sn').onclick=()=>mv(1);$('re').onclick=()=>posts();
+ if(LS.get('code')){room(true);posts()}
+ $('a-date').value=T;$('a-go').onclick=()=>busy($('a-go'),async()=>{const m=$('a-m'),o={action:'sermon',admin:$('a-code').value.trim(),url:$('a-url').value.trim(),title:$('a-title').value.trim(),date:$('a-date').value,ref:$('a-ref').value.trim(),by:$('a-by').value.trim()};if(!yid(o.url))return m.textContent='유튜브 링크를 확인해 주세요.';if(!o.title||!o.date)return m.textContent='제목과 날짜를 적어 주세요.';m.textContent='올리고 있어요…';try{const r=await call(o);sermons(r.sermons);for(const i of['a-url','a-title','a-ref'])$(i).value='';m.textContent='올렸어요. 이제 모두에게 보여요.'}catch(e){m.textContent=e.say}})}
+/* 설교 */
+function yid(u){try{const x=new URL(u),h=x.hostname.replace(/^(www|m)\./,''),i=h=='youtu.be'?x.pathname.split('/')[1]:h=='youtube.com'?x.searchParams.get('v')||x.pathname.match(/^\/(?:live|shorts|embed)\/([^/]+)/)?.[1]:'';return x.protocol=='https:'&&/^[\w-]{11}$/.test(i)?i:''}catch{return''}}
+const PIC='<svg viewBox="0 0 640 300" aria-hidden="true"><path d="M0 0H640V300H0Z" fill="#14342b"/><path d="M0 235Q160 170 330 225T640 200V300H0Z" fill="#2f7a4d"/><circle cx="320" cy="140" r="66" fill="#ffd23f"/><path d="M300 106l58 34-58 34z" fill="#14342b"/></svg>';
+function sermons(more){const L=[...(more||[]),...(typeof SERMONS=='undefined'?[]:SERMONS)].filter(x=>yid(x.url)&&/^\d{4}-\d\d-\d\d$/.test(x.date)).sort((a,b)=>a.date<b.date?1:a.date>b.date?-1:0),sub=x=>[dl(x.date),x.ref,x.by].filter(Boolean).join(' · '),v=$('sv'),lk=(x,c)=>{const a=el('a',null,c);a.href=x.url;a.target='_blank';a.rel='noopener';return a};v.replaceChildren();
+ if(!L.length){const d=el('div',null,'film'),t=el('div');d.innerHTML=PIC;t.append(el('h3','설교 영상을 준비하고 있어요'),el('p','매주 한 편씩 이곳에 올라와요.','sub'));d.append(t);v.append(d);return}
+ const x=L[0],d=el('div');d.append(el('h3',x.title),el('p',sub(x),'sub'));
+ if(URLX){const b=el('div',null,'film'),f=el('iframe'),a=lk(x);f.src='https://www.youtube-nocookie.com/embed/'+yid(x.url);f.title=x.title;f.allowFullscreen=true;f.loading='lazy';f.referrerPolicy='strict-origin-when-cross-origin';f.allow='fullscreen; encrypted-media; picture-in-picture';a.append(el('strong','유튜브에서 보기'));d.append(a);b.append(f,d);v.append(b)}
+ else{const a=lk(x,'film');a.innerHTML=PIC;d.append(el('strong','유튜브에서 보기'));a.append(d);v.append(a)}
+ if(L.length>1){const h=el('h3','지난 설교'),u=el('ul',null,'old');h.style.marginTop='30px';for(const y of L.slice(1)){const i=el('li'),b=lk(y);b.append(el('b',y.title),el('span',sub(y),'sub'));i.append(b);u.append(i)}v.append(h,u)}}
+sermons();if(URLX)call({action:'sermons'}).then(r=>sermons(r.sermons),()=>{});
+/* 화면 */
+const TABS=['qt','bible','thanks','sermon','records'];
+function tab(t){if(!TABS.includes(t))t='qt';hide();for(const x of TABS)$(x).hidden=x!=t;document.querySelectorAll('nav button').forEach(b=>b.dataset.t==t?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));if(t=='records')recs()}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{const s=document.querySelector('nav').offsetTop;try{history.replaceState(null,'','#'+b.dataset.t)}catch{}tab(b.dataset.t);if(scrollY>s)scrollTo(0,document.querySelector('header').offsetHeight)});addEventListener('hashchange',()=>tab(location.hash.slice(1)));
+const size=()=>document.documentElement.style.setProperty('--fs',D.size+'px');document.querySelectorAll('[data-z]').forEach(b=>b.onclick=()=>{D.size=Math.max(16,Math.min(30,D.size+2*b.dataset.z));size();save()});
+function all(){$('day').textContent=new Date().toLocaleDateString('ko-KR',{year:'numeric',month:'long',day:'numeric',weekday:'long'});qt();th();mark();go(...D.last);if(!$('records').hidden)recs()}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&iso(new Date())!=T){T=iso(new Date());SEL=SD=T;M=new Date();all();if(URLX&&LS.get('code'))posts()}});
+size();save();all();tab(location.hash.slice(1));
+}</script>
+</body></html>
